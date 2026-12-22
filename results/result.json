@@ -1,0 +1,17 @@
+{
+ "name": "semi_noisy_student_fix",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8697,
+ "chance": 0.8776,
+ "first10_loss": 3.74041,
+ "last10_loss": 0.94137,
+ "gpu_h": 0.033,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 07:31",
+ "notes": "Noisy Student (Xie et al. 2020): teacher on the labelled crops, soft pseudo-labels for the unlabelled crops, student (same size; paper: equal or larger) with strong augmentation + dropout 0.3 on labelled + pseudo-labelled data; 2 rounds (student becomes teacher). The S loss rule is applied to the final student only (12-22 fix: earlier versions mixed the teacher and student objectives in one curve); 3999 steps; seed 777"
+}
